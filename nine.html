@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>全魚九宮格｜虱目家鄉味</title>
+<meta name="description" content="隨機抽出虱目魚部位，小組搶答料理與惜食方法。">
+<meta property="og:title" content="全魚九宮格｜虱目家鄉味">
+<meta property="og:description" content="隨機抽出虱目魚部位，小組搶答料理與惜食方法。">
+<meta property="og:image" content="https://maxchin18.github.io/milkfish-hometown/img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=202612292227">
+</head>
+<body>
+<header class="top"><nav class="nav"><a class="brand" href="index.html"><img src="img/fish.png" alt="">虱目家鄉味</a><a class="tab" href="index.html">首頁</a><a class="tab" href="slides.html">簡報</a><a class="tab" href="pond.html">魚塭走讀</a><a class="tab" href="book.html">繪本</a><a class="tab" href="video.html">動畫</a><a class="tab on" href="nine.html">九宮格</a><a class="tab" href="papercraft.html">立體魚</a><a class="tab" href="quiz.html">知多少</a><a class="tab" href="worksheets.html">學習單</a></nav></header>
+<main>
+<div class="phead"><img src="img/res_nine.png" alt=""><div><h2>全魚九宮格</h2><span class="used">課程使用：活動三</span></div></div>
+<p>按「抽一格」抽出部位，小組搶答。紅圈是這個部位在魚身上的位置，再點一次格子就能看答案。</p>
+<div class="ninewrap"><div class="nine" id="nine"></div>
+<div><div class="card panel"><h3 id="ttl" aria-live="polite"></h3><p id="msg" style="min-height:3.6em;margin:.4em 0"></p><div class="clock" id="clock">30</div>
+<div class="btns" style="justify-content:center"><button class="b main" id="draw">抽一格</button><button class="b" id="flip" disabled>看答案</button></div>
+<p class="note" style="text-align:center;margin:12px 0 0"><span id="done"></span>　<label>答題時間 <select id="sec"><option>15</option><option selected>30</option><option>60</option></select> 秒</label></p></div>
+<div class="card panel" style="margin-top:16px"><h3 style="font-size:21px">小組計分板</h3><div id="teams"></div>
+<p class="note" style="margin:10px 0 0"><label>組數 <select id="num"><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label>　連點分數可以減 1 分</p>
+<div class="btns" style="margin-top:8px"><button class="b" id="again" style="font-size:16px">九宮格重來</button><button class="b" id="minus" style="font-size:16px">分數歸零</button></div></div></div></div>
+
+<div class="card share"><img src="img/qr_nine.png" alt="全魚九宮格 QR code"><div><b>用手機或平板開啟這一頁</b><p>掃描 QR code，或輸入網址：</p><code>https://maxchin18.github.io/milkfish-hometown/nine.html</code></div></div>
+</main>
+<footer>
+<p>臺南市安南區土城國民小學　｜　課程設計：林慧清、康伶妃、謝劼霖</p>
+<p>插圖以 ChatGPT、Google Gemini 生成，故事文字與課程由教師自編；旁白為 AI 語音合成；3D 教學、配樂與互動網頁以 Claude 協助製作。</p>
+<p>本網站為教學資源分享，歡迎教育用途列印使用，請勿商業使用。</p>
+</footer>
+<script>window.NINE = [{"n": "魚頭", "d": "魚頭湯", "t": "煮湯鮮甜，頭也不丟掉。", "img": "dish0", "at": [10, 52, 20, 66]}, {"n": "魚皮", "d": "魚皮湯", "t": "皮上帶點魚肉，燙一下就很 Q 彈。", "img": "dish1", "at": [52, 34, 60, 18]}, {"n": "魚肚", "d": "煎魚肚、魚肚粥", "t": "油脂多，小火慢煎，不必再加很多油。", "img": "dish2", "at": [36, 74, 34, 24]}, {"n": "魚腸", "d": "煎魚腸、魚腸煎蛋", "t": "要很新鮮，現撈現煮才好吃。", "img": "dish3", "at": [37, 68, 20, 20]}, null, {"n": "魚骨", "d": "熬高湯", "t": "取完肉的魚骨再利用，熬成一鍋好湯。", "img": "dish6", "at": [56, 51, 56, 14]}, {"n": "魚鱗", "d": "魚鱗凍", "t": "洗乾淨慢慢熬，放涼就變成凍。", "img": "dish7", "at": [62, 45, 24, 30]}, {"n": "魚柳（背肉）", "d": "魚丸湯、魚鬆", "t": "吃不完就炒成魚鬆，可以放比較久。", "img": "dish5", "at": [42, 42, 42, 28]}, {"n": "魚下巴", "d": "滷魚下巴", "t": "肉少味香，慢慢品嘗不浪費。", "img": "chin", "at": [13, 70, 18, 22]}];</script>
+<script src="assets/nine.js?v=202612292227"></script>
+</body>
+</html>
